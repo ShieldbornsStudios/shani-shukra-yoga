@@ -1,0 +1,10 @@
+{
+  "id": "shani-shukra-yoga",
+  "name": "Shani Shukra Yoga",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Colorize your tags — set text and background colors per tag, with optional color inheritance for all sub-tags.",
+  "author": "code-of-chaos",
+  "authorUrl": "https://github.com/code-of-chaos",
+  "isDesktopOnly": false
+}

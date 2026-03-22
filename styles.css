@@ -1,0 +1,56 @@
+/* Colored Tags Wrangler — plugin styles */
+
+/* ── Settings UI ─────────────────────────────────────────────────────────── */
+
+.ctw-tag-entry {
+    border: 1px solid var(--background-modifier-border);
+    border-radius: 8px;
+    padding: 4px 16px 12px;
+    margin-bottom: 14px;
+    background: var(--background-secondary);
+    transition: border-color 0.15s ease;
+}
+.ctw-tag-entry:hover { border-color: var(--interactive-accent); }
+.ctw-tag-entry .setting-item { border-top: none; padding-top: 8px; padding-bottom: 4px; }
+.ctw-header { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
+.ctw-tag-preview {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 0px;
+    font-size: 0.85em;
+    font-weight: 500;
+    margin-left: 8px;
+    vertical-align: middle;
+}
+.ctw-empty-state { text-align: center; padding: 32px 16px; color: var(--text-muted); font-style: italic; }
+
+/* ── Strip Obsidian's default hashtag pill — globally ────────────────────── */
+/*
+ * Obsidian's theme styles .cm-hashtag with its own background + padding.
+ * That grey pill sits at the SAME DOM level as our decoration span,
+ * so child selectors can never reach it. We reset it globally here,
+ * and our .ctw-tag-bg decoration puts the custom color back for colored tags.
+ */
+.cm-hashtag,
+.cm-hashtag-begin,
+.cm-hashtag-end {
+    background: none !important;
+    background-color: transparent !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+
+/* ── Live Preview: our CM6 decoration ───────────────────────────────────── */
+
+.ctw-tag {
+    color: var(--ctw-color) !important;
+}
+
+.ctw-tag.ctw-tag-bg {
+    background-color: var(--ctw-bg) !important;
+    border-radius: 0px !important;
+    padding: 1px 5px !important;
+}
